@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://greenpointcompliance.com/sitemap.xml
